@@ -129,6 +129,26 @@ test('MyMemory result is cached and a warning falls back without showing the war
   assert.equal(calls.length, 1);
 });
 
+test('an echoed source is not shown as the translation', async () => {
+  const calls = [];
+  const fetchImpl = async (url) => {
+    const href = String(url);
+    calls.push(href);
+    if (href.includes('mymemory')) {
+      return jsonResponse({
+        responseStatus: 200,
+        responseData: { translatedText: 'Come stai?', match: 1 },
+      });
+    }
+    return jsonResponse([[['How are you?', 'Come stai?']]]);
+  };
+  const translator = createTranslator({ fetch: fetchImpl, storage: memoryStorage(), now: () => 0 });
+  const result = await translator.translate('Come stai?', 'it', 'en');
+  assert.equal(result.text, 'How are you?');
+  assert.equal(result.provider, 'backup');
+  assert.equal(calls.length, 2);
+});
+
 test('a normal MyMemory translation is used and cased', async () => {
   const fetchImpl = async (url) => {
     assert.match(String(url), /langpair=en%7Cit|langpair=en\|it/);

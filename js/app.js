@@ -208,6 +208,9 @@ async function run(reason, gen) {
       const result = await translator.translate(job.text, from, to, signal);
       if (gen !== generation) return null;
       translations[job.kind] = { query: job.text, ...result };
+      if (job.kind === 'sentence') {
+        status = { text: timingLine([{ ...result, kind: 'sentence' }]), error: false };
+      }
       render();
       return { kind: job.kind, ...result };
     } catch (error) {

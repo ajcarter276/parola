@@ -133,6 +133,18 @@ export function createTranslator(options = {}) {
         provider = 'backup';
       }
 
+      // A service sometimes echoes the source. That must not be shown as
+      // the other language. Try the service we have not used yet.
+      if (sameMeaning(raw, prepared.query)) {
+        if (provider === 'mymemory') {
+          raw = await fromBackup(fetchImpl, prepared.query, from, to, signal);
+          provider = 'backup';
+        }
+        if (sameMeaning(raw, prepared.query)) {
+          throw new TranslateError("That line couldn't be translated.", 'bad');
+        }
+      }
+
       const display = matchLeadingCase(prepared.query, raw);
       remember(prepared.key, display);
       return {
@@ -358,6 +370,13 @@ function networkError(error) {
   }
   if (error instanceof TranslateError) return error;
   return new TranslateError("Couldn't reach the translator. Try again in a moment.", 'network');
+}
+
+function sameMeaning(a, b) {
+  const norm = (value) => String(value).toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').replace(/\s+/g, ' ').trim();
+  const left = norm(a);
+  const right = norm(b);
+  return Boolean(left) && left === right;
 }
 
 function isAbort(error, signal) {
