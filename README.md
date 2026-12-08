@@ -28,15 +28,23 @@ Deploy it (below), open the URL in Safari, and type the way you would in Message
 
 Give each line a beat. The bar is not supposed to translate every letter.
 
-## Deploy on Vercel
+## Host it on GitHub Pages
 
-The site is static. There is no build.
+The site is the files at the root of the repository. GitHub Actions publishes them on every push to `main` (`.github/workflows/pages.yml`).
+
+Once the public repository `ajcarter276/parola` exists and Pages is enabled, the site is at:
+
+`https://ajcarter276.github.io/parola/`
+
+Paths in the page are relative, so it also works in that subpath.
+
+### Deploy on Vercel instead
 
 1. From this folder, run `npx vercel`.
 2. When it asks, set the framework to **Other**, leave the build command empty, and use the project root as the output.
 3. Open the URL it prints on the iPhone.
 
-`vercel.json` already says there is nothing to install or build. Importing the folder on [vercel.com/new](https://vercel.com/new) and choosing **Other** is the same result. Any other static host works the same way: publish this directory as the site root.
+`vercel.json` already says there is nothing to install or build.
 
 ## How translation works
 
