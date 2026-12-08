@@ -32,9 +32,11 @@ Give each line a beat. The bar is not supposed to translate every letter.
 
 The site is the files at the root of the repository. GitHub Actions publishes them on every push to `main` (`.github/workflows/pages.yml`).
 
-Once the public repository `ajcarter276/parola` exists and Pages is enabled, the site is at:
+The site is published from this repository:
 
-`https://ajcarter276.github.io/parola/`
+[https://ajcarter276.github.io/parola/](https://ajcarter276.github.io/parola/)
+
+Source: [github.com/ajcarter276/parola](https://github.com/ajcarter276/parola)
 
 Paths in the page are relative, so it also works in that subpath.
 
