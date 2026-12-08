@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f2f2f7" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+  <meta name="robots" content="noindex">
+  <meta name="description" content="Type in English and see Italian in the bar above the field, the way a keyboard suggestion strip would show it.">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Parola">
+  <title>Parola — Italian as you type</title>
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip" href="#field">Skip to the message field</a>
+  <div class="app">
+    <header class="nav" id="nav">
+      <h1>Parola</h1>
+      <button type="button" class="swap" id="swap" aria-label="Translation direction, English to Italian. Activate to swap.">EN → IT</button>
+    </header>
+    <main id="main">
+      <h2 id="headline">Italian as you type</h2>
+      <p class="lede" id="lede"></p>
+      <h3 class="section-label">Try a line</h3>
+      <div class="examples" id="examples"></div>
+      <p class="note" id="note"></p>
+    </main>
+    <footer class="dock">
+      <div class="bar">
+        <p class="lang-label" id="lang-label">Italian</p>
+        <button type="button" class="sentence" id="sentence-btn" aria-disabled="true">
+          <span class="sentence-text" id="sentence-text">Italian shows up here</span>
+          <span class="icon-slot" id="copy-slot" hidden>
+            <svg class="icon icon-copy" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+              <rect x="8" y="8" width="11" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"></rect>
+              <path d="M5 15V6a2 2 0 0 1 2-2h9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path>
+            </svg>
+            <svg class="icon icon-check" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+              <path d="M5 12.5 9.2 17 19 7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path>
+            </svg>
+          </span>
+        </button>
+        <p class="status" id="status" role="status" hidden></p>
+        <div class="candidates" id="candidates">
+          <button type="button" class="candidate" id="word-btn" aria-disabled="true">
+            <span class="target" id="word-target">—</span>
+            <span class="source" id="word-source">Latest word</span>
+          </button>
+          <button type="button" class="candidate" id="phrase-btn" aria-disabled="true">
+            <span class="target" id="phrase-target">—</span>
+            <span class="source" id="phrase-source">Latest phrase</span>
+          </button>
+        </div>
+      </div>
+      <div class="composer">
+        <label class="sr-only" for="field" id="field-label">Message in English</label>
+        <textarea id="field" rows="1" maxlength="4000" placeholder="Type in English" autocomplete="off" autocapitalize="sentences" autocorrect="on" spellcheck="true" enterkeyhint="done"></textarea>
+      </div>
+    </footer>
+  </div>
+  <p class="sr-only" id="live" aria-live="polite"></p>
+  <noscript>
+    <p class="note">Parola needs JavaScript to translate as you type.</p>
+  </noscript>
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>

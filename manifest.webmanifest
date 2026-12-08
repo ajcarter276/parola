@@ -1,0 +1,17 @@
+{
+  "name": "Parola",
+  "short_name": "Parola",
+  "description": "Italian translations as you type, in the spot a keyboard suggestion bar would sit.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f2f2f7",
+  "theme_color": "#f2f2f7",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
