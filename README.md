@@ -30,7 +30,7 @@ Give each line a beat. The bar is not supposed to translate every letter.
 
 ## Host it on GitHub Pages
 
-The site is the files at the root of the repository. GitHub Actions publishes them on every push to `main` (`.github/workflows/pages.yml`).
+The site is the files at the root of the repository. GitHub Pages publishes the `main` branch, so a push updates the phone URL.
 
 The site is published from this repository:
 
