@@ -1,0 +1,498 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		06FA340C48815D9472EA39FA /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E0E1E53F6149787918235A42 /* ContentView.swift */; };
+		0ABA1705F567421A7010FF74 /* Translator.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA3D0F6CE5831B84E6F676AE /* Translator.swift */; };
+		208DC36B90E1589C77583550 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 68E82F94C0E6CAD0A9963CA1 /* Assets.xcassets */; };
+		315B05F393654C61AB742EB8 /* Segmenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 36C7C55EF704A2FED432A979 /* Segmenter.swift */; };
+		401013A979562DD0708C8C4C /* KeyboardModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4D6EA7876EBC2884030516C /* KeyboardModel.swift */; };
+		49F92A1F50D739142804A433 /* LocalDictionary.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FA7873CE4EC1835F5D9CDCD /* LocalDictionary.swift */; };
+		5FD1865E594AF55D66D96FB9 /* ParolaApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = DB2FDD2695CB9AADEDE0A66B /* ParolaApp.swift */; };
+		7B651EDB80D9A67EBAD700DB /* Translator.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA3D0F6CE5831B84E6F676AE /* Translator.swift */; };
+		7D1F154EF520645426512314 /* Segmenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 36C7C55EF704A2FED432A979 /* Segmenter.swift */; };
+		BBF15EF61B2ADD3D458FF8EB /* KeyboardRootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 509CD9F41045EF267789AE53 /* KeyboardRootView.swift */; };
+		D8E35EA0EC839EF775C14D79 /* ParolaKeyboard.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 09416A286A57A4DDB473E1FE /* ParolaKeyboard.appex */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		DED4A2602BAD98A3A31EF78E /* KeyboardViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 26816C5D8A3BF77658A1406F /* KeyboardViewController.swift */; };
+		DF424E7BE36CB653B8268D22 /* LocalDictionary.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FA7873CE4EC1835F5D9CDCD /* LocalDictionary.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		33EEE0BB0650B04F37A37499 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = C7F064DBA84C53A50E5DBE69 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F300C80A41FB3442E0468408;
+			remoteInfo = ParolaKeyboard;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		D8A5373F6CD63030DB82C3D9 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				D8E35EA0EC839EF775C14D79 /* ParolaKeyboard.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		09416A286A57A4DDB473E1FE /* ParolaKeyboard.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = ParolaKeyboard.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		1FA7873CE4EC1835F5D9CDCD /* LocalDictionary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalDictionary.swift; sourceTree = "<group>"; };
+		26816C5D8A3BF77658A1406F /* KeyboardViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyboardViewController.swift; sourceTree = "<group>"; };
+		36C7C55EF704A2FED432A979 /* Segmenter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Segmenter.swift; sourceTree = "<group>"; };
+		4FC15FAD35D03252572AFC4D /* Parola.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Parola.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		509CD9F41045EF267789AE53 /* KeyboardRootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyboardRootView.swift; sourceTree = "<group>"; };
+		68E82F94C0E6CAD0A9963CA1 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		7863C367078DCBF910086C89 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		918F46A5A3C3D6CA0E7510EF /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		A4D6EA7876EBC2884030516C /* KeyboardModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyboardModel.swift; sourceTree = "<group>"; };
+		DA3D0F6CE5831B84E6F676AE /* Translator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Translator.swift; sourceTree = "<group>"; };
+		DB2FDD2695CB9AADEDE0A66B /* ParolaApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ParolaApp.swift; sourceTree = "<group>"; };
+		E0E1E53F6149787918235A42 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		0493549FAF396F9497B360B5 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				1FA7873CE4EC1835F5D9CDCD /* LocalDictionary.swift */,
+				36C7C55EF704A2FED432A979 /* Segmenter.swift */,
+				DA3D0F6CE5831B84E6F676AE /* Translator.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		06941292773AA74B00BBBADA /* ParolaKeyboard */ = {
+			isa = PBXGroup;
+			children = (
+				918F46A5A3C3D6CA0E7510EF /* Info.plist */,
+				A4D6EA7876EBC2884030516C /* KeyboardModel.swift */,
+				509CD9F41045EF267789AE53 /* KeyboardRootView.swift */,
+				26816C5D8A3BF77658A1406F /* KeyboardViewController.swift */,
+			);
+			path = ParolaKeyboard;
+			sourceTree = "<group>";
+		};
+		2E23B058F3C0AC2309593554 = {
+			isa = PBXGroup;
+			children = (
+				DB258522C0BEDC68810A94E1 /* Parola */,
+				06941292773AA74B00BBBADA /* ParolaKeyboard */,
+				0493549FAF396F9497B360B5 /* Shared */,
+				BB3236944E7A0E1C7698493A /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		BB3236944E7A0E1C7698493A /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				4FC15FAD35D03252572AFC4D /* Parola.app */,
+				09416A286A57A4DDB473E1FE /* ParolaKeyboard.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		DB258522C0BEDC68810A94E1 /* Parola */ = {
+			isa = PBXGroup;
+			children = (
+				68E82F94C0E6CAD0A9963CA1 /* Assets.xcassets */,
+				E0E1E53F6149787918235A42 /* ContentView.swift */,
+				7863C367078DCBF910086C89 /* Info.plist */,
+				DB2FDD2695CB9AADEDE0A66B /* ParolaApp.swift */,
+			);
+			path = Parola;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		7414D7F9BDCAEAE9005DA7BA /* Parola */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 163DDBE788DA486C81BE37A8 /* Build configuration list for PBXNativeTarget "Parola" */;
+			buildPhases = (
+				4F2AC0D921DA7467DD124F01 /* Sources */,
+				4D5EE8DA6AF0BF8BAB28520F /* Resources */,
+				D8A5373F6CD63030DB82C3D9 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A1FE820954F621EB08232825 /* PBXTargetDependency */,
+			);
+			name = Parola;
+			packageProductDependencies = (
+			);
+			productName = Parola;
+			productReference = 4FC15FAD35D03252572AFC4D /* Parola.app */;
+			productType = "com.apple.product-type.application";
+		};
+		F300C80A41FB3442E0468408 /* ParolaKeyboard */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E90F7CD1C73F96E735BF324D /* Build configuration list for PBXNativeTarget "ParolaKeyboard" */;
+			buildPhases = (
+				B31C3AA6851C95567B73A036 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ParolaKeyboard;
+			packageProductDependencies = (
+			);
+			productName = ParolaKeyboard;
+			productReference = 09416A286A57A4DDB473E1FE /* ParolaKeyboard.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		C7F064DBA84C53A50E5DBE69 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					7414D7F9BDCAEAE9005DA7BA = {
+						ProvisioningStyle = Automatic;
+					};
+					F300C80A41FB3442E0468408 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 51C6C6D2FB62DB4BCDE624AA /* Build configuration list for PBXProject "Parola" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 2E23B058F3C0AC2309593554;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = BB3236944E7A0E1C7698493A /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				7414D7F9BDCAEAE9005DA7BA /* Parola */,
+				F300C80A41FB3442E0468408 /* ParolaKeyboard */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		4D5EE8DA6AF0BF8BAB28520F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				208DC36B90E1589C77583550 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		4F2AC0D921DA7467DD124F01 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				06FA340C48815D9472EA39FA /* ContentView.swift in Sources */,
+				49F92A1F50D739142804A433 /* LocalDictionary.swift in Sources */,
+				5FD1865E594AF55D66D96FB9 /* ParolaApp.swift in Sources */,
+				315B05F393654C61AB742EB8 /* Segmenter.swift in Sources */,
+				0ABA1705F567421A7010FF74 /* Translator.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B31C3AA6851C95567B73A036 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				401013A979562DD0708C8C4C /* KeyboardModel.swift in Sources */,
+				BBF15EF61B2ADD3D458FF8EB /* KeyboardRootView.swift in Sources */,
+				DED4A2602BAD98A3A31EF78E /* KeyboardViewController.swift in Sources */,
+				DF424E7BE36CB653B8268D22 /* LocalDictionary.swift in Sources */,
+				7D1F154EF520645426512314 /* Segmenter.swift in Sources */,
+				7B651EDB80D9A67EBAD700DB /* Translator.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		A1FE820954F621EB08232825 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F300C80A41FB3442E0468408 /* ParolaKeyboard */;
+			targetProxy = 33EEE0BB0650B04F37A37499 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		346E112F8C17A5D1DFA7AC48 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = ParolaKeyboard/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.parola.ios.keyboard;
+				PRODUCT_MODULE_NAME = ParolaKeyboard;
+				PRODUCT_NAME = ParolaKeyboard;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		34AF92B56E26542C277EA986 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		4D29FE35E61E39753ACFB5FC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Parola/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Parola;
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.parola.ios;
+				PRODUCT_MODULE_NAME = Parola;
+				PRODUCT_NAME = Parola;
+				SDKROOT = iphoneos;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		5C8A204CC34D07CA7CD17A27 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		828CDD9D9B9AC792D7A05346 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Parola/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Parola;
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.parola.ios;
+				PRODUCT_MODULE_NAME = Parola;
+				PRODUCT_NAME = Parola;
+				SDKROOT = iphoneos;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		E832D20480B16DBB3307D0CC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = ParolaKeyboard/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.parola.ios.keyboard;
+				PRODUCT_MODULE_NAME = ParolaKeyboard;
+				PRODUCT_NAME = ParolaKeyboard;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		163DDBE788DA486C81BE37A8 /* Build configuration list for PBXNativeTarget "Parola" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4D29FE35E61E39753ACFB5FC /* Debug */,
+				828CDD9D9B9AC792D7A05346 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		51C6C6D2FB62DB4BCDE624AA /* Build configuration list for PBXProject "Parola" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5C8A204CC34D07CA7CD17A27 /* Debug */,
+				34AF92B56E26542C277EA986 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		E90F7CD1C73F96E735BF324D /* Build configuration list for PBXNativeTarget "ParolaKeyboard" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				346E112F8C17A5D1DFA7AC48 /* Debug */,
+				E832D20480B16DBB3307D0CC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = C7F064DBA84C53A50E5DBE69 /* Project object */;
+}
