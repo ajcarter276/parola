@@ -88,6 +88,12 @@ These are the things the prototype made obvious. The timings below are from a de
 
 This was not run on a device. There is no Mac in this setup, which is the point of the prototype.
 
+## Native iOS proof of concept
+
+The Xcode project lives in [`ios/`](ios/). It is a host app plus a custom keyboard extension. The web prototype above is unchanged.
+
+See [`ios/README.md`](ios/README.md) for how translation works in the keyboard, Simulator limits, and TestFlight steps.
+
 ## Layout
 
 | File | Role |
